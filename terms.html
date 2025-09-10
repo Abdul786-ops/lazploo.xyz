@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms of Service - Lazploo.xyz</title>
+    <link rel='shortcut icon' type='image/x-icon' href='favicon.ico' />
+    <meta name="description" content="Terms of Service for Lazploo.xyz - Rules and conditions for using our social entertainment platform.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+     <style>
+        :root {
+            --deep-purple: #1A0933;          /* Deep Purple */
+            --violet: #6E34BF;               /* Violet */
+            --lavender: #9D71EE;             /* Lavender */
+            --soft-lilac: #D4C2FC;           /* Soft Lilac */
+            --pale-lavender: #EAE4FC;        /* Pale Lavender */
+            --light-cream: #F8F6FE;          /* Light Cream */
+            --dark-space: #0D041C;           /* Dark Space */
+            --gradient-primary: linear-gradient(135deg, var(--violet) 0%, var(--lavender) 100%);
+            --gradient-secondary: linear-gradient(135deg, var(--soft-lilac) 0%, var(--lavender) 100%);
+            --gradient-dark: linear-gradient(135deg, #150927 0%, #1A0933 100%);
+            --shadow-purple: 0 6px 24px rgba(110, 52, 191, 0.3);
+            --shadow-lavender: 0 6px 24px rgba(157, 113, 238, 0.3);
+            --shadow-dark: 0 12px 36px rgba(0, 0, 0, 0.6);
+            --border-radius: 16px;
+            --border-radius-lg: 24px;
+         }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            color: var(--pale-lavender);
+            background-color: var(--dark-space);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            line-height: 1.3;
+            margin-bottom: 1.2rem;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Age Disclaimer */
+        .age-notice {
+            background: var(--gradient-secondary);
+            color: var(--dark-space);
+            text-align: center;
+            padding: 10px 0;
+            font-weight: 600;
+            font-size: 14px;
+            position: relative;
+            z-index: 1001;
+        }
+
+        /* Header Styles */
+        header {
+            position: fixed;
+            top: 30px;
+            left: 0;
+            width: 100%;
+            padding: 15px 0;
+            z-index: 1000;
+            transition: all 0.3s ease;
+            background: rgba(26, 9, 51, 0.85);
+            backdrop-filter: blur(12px);
+        }
+
+        header.scrolled {
+            top: 0;
+            background-color: rgba(26, 9, 51, 0.95);
+            padding: 15px 0;
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            font-size: 26px;
+            font-weight: 800;
+            color: var(--lavender);
+            text-decoration: none;
+            font-family: 'Montserrat', sans-serif;
+            text-transform: uppercase;
+            letter-spacing: 1.2px;
+        }
+
+        .logo-img {
+            width: 46px;
+            height: 46px;
+            margin-right: 14px;
+            background: var(--gradient-primary);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .logo-img::before {
+            content: '';
+            position: absolute;
+            width: 22px;
+            height: 22px;
+            background: var(--violet);
+            border-radius: 50%;
+            top: 6px;
+            left: 6px;
+            opacity: 0.8;
+        }
+
+        .logo-img::after {
+            content: '';
+            position: absolute;
+            width: 12px;
+            height: 12px;
+            background: var(--lavender);
+            border-radius: 50%;
+            bottom: 6px;
+            right: 6px;
+            opacity: 0.8;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 36px;
+        }
+
+        .nav-link {
+            color: var(--pale-lavender);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+            position: relative;
+            font-size: 16px;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+        }
+
+        .nav-link:hover {
+            color: var(--lavender);
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -6px;
+            left: 0;
+            width: 0;
+            height: 3px;
+            background: var(--gradient-primary);
+            transition: width 0.3s ease;
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--pale-lavender);
+            font-size: 1.6rem;
+            cursor: pointer;
+            z-index: 1002;
+        }
+
+        /* Disclaimer Hero Section */
+        .disclaimer-hero {
+            position: relative;
+            height: 50vh;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            overflow: hidden;
+            padding-top: 120px;
+        }
+
+        .disclaimer-hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--gradient-dark);
+            opacity: 0.92;
+            z-index: -1;
+        }
+
+        .disclaimer-hero-background {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -2;
+            background: url('https://images.unsplash.com/photo-1589829545856-d10d557cf95f?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1528&q=80') no-repeat center center/cover;
+        }
+
+        .disclaimer-hero-content {
+            max-width: 900px;
+            padding: 0 20px;
+            z-index: 2;
+        }
+
+        .disclaimer-heading {
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin-bottom: 1.8rem;
+            background: var(--gradient-primary);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            text-shadow: 0 0 20px rgba(110, 52, 191, 0.5);
+        }
+
+        .disclaimer-subheading {
+            font-size: 1.3rem;
+            font-weight: 300;
+            margin-bottom: 2rem;
+            color: var(--light-cream);
+        }
+
+        /* Disclaimer Content Section */
+        .disclaimer-content {
+            padding: 80px 0;
+            background-color: var(--deep-purple);
+            position: relative;
+        }
+
+        .disclaimer-content::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" opacity="0.04"><defs><pattern id="grain" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="50" cy="50" r="40" fill="%236E34BF" /></pattern></defs><rect width="100" height="100" fill="url(%23grain)" /></svg>') repeat;
+            z-index: 0;
+        }
+
+        .disclaimer-container {
+            max-width: 900px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .disclaimer-section {
+            margin-bottom: 50px;
+            background: rgba(13, 4, 28, 0.6);
+            padding: 30px;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow-dark);
+            border-left: 4px solid var(--violet);
+        }
+
+        .disclaimer-title {
+            font-size: 1.8rem;
+            color: var(--lavender);
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+        }
+
+        .disclaimer-title i {
+            margin-right: 15px;
+            font-size: 1.5rem;
+        }
+
+        .disclaimer-text {
+            margin-bottom: 20px;
+            color: var(--light-cream);
+            line-height: 1.8;
+        }
+
+        .disclaimer-list {
+            padding-left: 30px;
+            margin-bottom: 20px;
+        }
+
+        .disclaimer-list li {
+            margin-bottom: 10px;
+            color: var(--light-cream);
+        }
+
+        .highlight-box {
+            background: rgba(110, 52, 191, 0.15);
+            border: 1px solid rgba(110, 52, 191, 0.3);
+            padding: 20px;
+            border-radius: var(--border-radius);
+            margin: 25px 0;
+        }
+
+        .highlight-box p {
+            color: var(--light-cream);
+            margin: 0;
+            font-weight: 500;
+        }
+
+        .highlight-box i {
+            color: var(--lavender);
+            margin-right: 10px;
+        }
+
+        /* Floating Animation Elements */
+        .floating-items {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            top: 0;
+            left: 0;
+            z-index: 1;
+        }
+
+        .floating-item {
+            position: absolute;
+            width: 24px;
+            height: 24px;
+            background: var(--gradient-primary);
+            border-radius: 50%;
+            opacity: 0.5;
+            animation: floatAnimation 18s infinite linear;
+        }
+
+        .floating-item:nth-child(1) {
+            top: 22%;
+            left: 12%;
+            width: 34px;
+            height: 34px;
+            animation-duration: 22s;
+        }
+
+        .floating-item:nth-child(2) {
+            top: 62%;
+            left: 82%;
+            width: 18px;
+            height: 18px;
+            animation-duration: 28s;
+            animation-delay: 2.5s;
+        }
+
+        .floating-item:nth-child(3) {
+            top: 42%;
+            left: 64%;
+            width: 28px;
+            height: 28px;
+            animation-duration: 20s;
+            animation-delay: 1.2s;
+        }
+
+        .floating-item:nth-child(4) {
+            top: 72%;
+            left: 32%;
+            width: 22px;
+            height: 22px;
+            animation-duration: 25s;
+            animation-delay: 3.5s;
+        }
+
+        @keyframes floatAnimation {
+            0% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-24px) rotate(180deg); }
+            100% { transform: translateY(0) rotate(360deg); }
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--deep-purple);
+            color: var(--pale-lavender);
+            padding: 70px 0 36px;
+            position: relative;
+        }
+
+        footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='100' height='100' opacity='0.04'><defs><pattern id='lines' width='10' height='10' patternUnits='userSpaceOnUse'><line x1='0' y1='0' x2='10' y2='10' stroke='%236E34BF' stroke-width='0.5' /></pattern></defs><rect width='100' height='100' fill='url(%23lines)' /></svg>') repeat;
+            z-index: 0;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .footer-column h3 {
+            font-size: 1.25rem;
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 10px;
+            color: var(--lavender);
+        }
+
+        .footer-column h3::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 30px;
+            height: 3px;
+            background: var(--gradient-primary);
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+
+        .footer-links a {
+            color: var(--pale-lavender);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--lavender);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.1);
+            color: var(--pale-lavender);
+            transition: all 0.3s ease;
+        }
+
+        .social-links a:hover {
+            background: var(--gradient-primary);
+            color: var(--dark-space);
+            transform: translateY(-3px);
+        }
+
+        .legal-notice {
+            background: rgba(0, 0, 0, 0.2);
+            padding: 20px;
+            border-radius: var(--border-radius);
+            margin-top: 30px;
+            font-size: 0.9rem;
+            text-align: center;
+            color: var(--pale-lavender);
+            position: relative;
+            z-index: 1;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: var(--pale-lavender);
+            font-size: 0.9rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Responsive Adjustments */
+        @media (max-width: 968px) {
+            .nav-menu {
+                gap: 24px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .disclaimer-heading {
+                font-size: 2.5rem;
+            }
+            
+            .disclaimer-subheading {
+                font-size: 1.1rem;
+            }
+            
+            .nav-menu {
+                position: fixed;
+                top: 0;
+                left: -100%;
+                flex-direction: column;
+                background-color: var(--deep-purple);
+                width: 100%;
+                height: 100vh;
+                text-align: center;
+                transition: 0.3s;
+                box-shadow: 0 12px 32px rgba(0, 0, 0, 0.08);
+                padding: 100px 0 30px;
+                gap: 0;
+                z-index: 1000;
+            }
+
+            .nav-menu.active {
+                left: 0;
+            }
+
+            .nav-menu li {
+                margin: 18px 0;
+            }
+
+             .responsible-entertainment {
+            margin-top: 2.5rem;
+            }
+
+            .responsible-entertainment h5 {
+                margin-bottom: 1.2rem;
+                color: var(--light-cream);
+                text-align: center;
+            }
+
+            .responsible-logos {
+                display: flex;
+                justify-content: center;
+                gap: 24px;
+                flex-wrap: wrap;
+            }
+
+            .responsible-logos img {
+                border-radius: 5px;
+                height: 40px;
+            }
+
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .floating-item {
+                display: none;
+            }
+            
+            .footer-grid {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            
+            .footer-column h3::after {
+                left: 50%;
+                transform: translateX(-50%);
+            }
+        }
+    </style>
+
+</head>
+<body>
+    <!-- Age Notice -->
+    <div class="age-notice">
+        <div class="container">
+            <p>LAZPLOO.XYZ IS A SOCIAL ENTERTAINMENT PLATFORM - YOU MUST BE 18+ TO ACCESS OUR CONTENT</p>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <div class="logo-img"><i class="fas fa-compass"></i></div>
+                LAZPLOO.XYZ
+            </a>
+            <button class="mobile-menu-btn" aria-label="Toggle navigation menu"><i class="fas fa-bars"></i></button>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="play.html" class="nav-link">Play Now</a></li>
+                <li><a href="disclaimer.html" class="nav-link">Disclaimer</a></li>
+                <li><a href="terms.html" class="nav-link active">Terms</a></li>
+                <li><a href="privacy.html" class="nav-link">Privacy</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="disclaimer-hero">
+        <div class="disclaimer-hero-background"></div>
+        <div class="floating-items">
+            <div class="floating-item"></div>
+            <div class="floating-item"></div>
+            <div class="floating-item"></div>
+            <div class="floating-item"></div>
+        </div>
+        <div class="disclaimer-hero-content">
+            <h1 class="disclaimer-heading">Terms of Service</h1>
+            <p class="disclaimer-subheading">Please read these terms carefully before using Lazploo.xyz</p>
+        </div>
+    </section>
+
+    <!-- Terms Content -->
+    <section class="disclaimer-content">
+        <div class="container disclaimer-container">
+            <div class="disclaimer-section">
+                <h2 class="disclaimer-title"><i class="fas fa-scroll"></i> Acceptance of Terms</h2>
+                <p class="disclaimer-text">By accessing or using Lazploo.xyz ("the Site"), you agree to be bound by these Terms of Service and all applicable laws. If you do not agree, please discontinue using the Site immediately.</p>
+            </div>
+
+            <div class="disclaimer-section">
+                <h2 class="disclaimer-title"><i class="fas fa-user"></i> User Responsibilities</h2>
+                <p class="disclaimer-text">As a user, you agree to:</p>
+                <ul class="disclaimer-list">
+                    <li>Provide accurate and truthful information when creating an account.</li>
+                    <li>Use the platform only for lawful and permitted activities.</li>
+                    <li>Respect the intellectual property rights of Lazploo.xyz and others.</li>
+                </ul>
+            </div>
+
+            <div class="disclaimer-section">
+                <h2 class="disclaimer-title"><i class="fas fa-ban"></i> Prohibited Activities</h2>
+                <p class="disclaimer-text">You agree not to engage in the following:</p>
+                <ul class="disclaimer-list">
+                    <li>Hacking, scraping, or disrupting the Site's functionality.</li>
+                    <li>Sharing adult content involving minors or illegal materials.</li>
+                    <li>Using the Site for financial fraud, spam, or harassment.</li>
+                </ul>
+                <div class="highlight-box">
+                    <p><i class="fas fa-exclamation-triangle"></i> Violation of these rules may result in permanent account suspension and legal action.</p>
+                </div>
+            </div>
+
+            <div class="disclaimer-section">
+                <h2 class="disclaimer-title"><i class="fas fa-copyright"></i> Intellectual Property Rights</h2>
+                <p class="disclaimer-text">All content, graphics, logos, and designs on Lazploo.xyz are the exclusive property of Lazploo.xyz unless otherwise stated. Unauthorized use, reproduction, or distribution is strictly prohibited.</p>
+            </div>
+
+            <div class="disclaimer-section">
+                <h2 class="disclaimer-title"><i class="fas fa-shield-alt"></i> Limitation of Liability</h2>
+                <p class="disclaimer-text">Lazploo.xyz is not liable for any indirect, incidental, or consequential damages resulting from your use of the platform.</p>
+            </div>
+
+            <div class="disclaimer-section">
+                <h2 class="disclaimer-title"><i class="fas fa-sync-alt"></i> Modifications to Terms</h2>
+                <p class="disclaimer-text">We reserve the right to update or modify these Terms at any time. Continued use of the Site after changes constitutes your acceptance of the revised Terms.</p>
+                <div class="highlight-box">
+                    <p><i class="fas fa-clock"></i> Last Updated: June 15, 2025</p>
+                </div>
+            </div>
+
+            <div class="disclaimer-section">
+                <h2 class="disclaimer-title"><i class="fas fa-envelope"></i> Contact Information</h2>
+                <p class="disclaimer-text">For questions regarding these Terms, contact us at:</p>
+                <ul class="disclaimer-list">
+                    <li>Email: legal@lazploo.xyz</li>
+                    <li>Website: <a href="https://lazploo.xyz/contact">Contact Form</a></li>
+                </ul>
+            </div>
+
+            <div class="responsible-entertainment">
+
+                <h5>Committed to Responsible Entertainment</h5>
+
+                 <div class="responsible-logos">
+                    <a href="#" target="_blank">
+                        <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='40'><rect width='100' height='40' fill='%231A0933' rx='5'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' font-family='Arial' font-size='10' fill='%236E34BF'>Play Responsibly</text></svg>" alt="Play Responsibly">
+                    </a>
+                    <a href="#" target="_blank">
+                        <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='40'><rect width='100' height='40' fill='%231A0933' rx='5'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' font-family='Arial' font-size='10' fill='%236E34BF'>18+ Only</text></svg>" alt="18+ only">
+                    </a>
+                    <a href="#" target="_blank">
+                        <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='40'><rect width='100' height='40' fill='%231A0933' rx='5'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' font-family='Arial' font-size='10' fill='%236E34BF'>Take Breaks</text></svg>" alt="Take Breaks">
+                    </a>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Brand Column -->
+                <div class="footer-column">
+                    <h3 class="footer-logo">Lazploo.xyz</h3>
+                    <p class="footer-description">
+                        Dive into premium social entertainment – immersive virtual adventures, creativity, and meaningful global interactions designed exclusively for adults.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="play.html">Play Now</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#experiences">Featured Activities</a></li>
+                        <li><a href="#features">Why Choose Us?</a></li>
+                    </ul>
+                </div>
+
+                <!-- Legal & Policies -->
+                <div class="footer-column">
+                    <h3>Legal & Policies</h3>
+                    <ul class="footer-links">
+                        <li><a href="terms.html">Terms of Service</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="disclaimer.html">Disclaimer</a></li>
+                        <li><a href="#">Responsible Entertainment</a></li>
+                    </ul>
+                </div>
+
+                <!-- Support -->
+                <div class="footer-column">
+                    <h3>Support</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Help Center</a></li>
+                        <li>Email: <a href="mailto:support@lazploo.xyz">support@lazploo.xyz</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Legal Notice -->
+            <div class="legal-notice">
+                <p><strong>Important:</strong> lazploo.xyz is strictly for audiences aged 18+ only. Content is for entertainment purposes; no gambling or real-money transactions are involved. Play responsibly.</p>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <p>&copy; 2025 lazploo.xyz. Premium Social Entertainment Experiences. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+        const navMenu = document.querySelector('.nav-menu');
+        mobileMenuBtn.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+
+        const header = document.querySelector('header');
+        window.addEventListener('scroll', () => {
+            header.classList.toggle('scrolled', window.scrollY > 30);
+        });
+    </script>
+</body>
+</html>
